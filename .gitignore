@@ -1,0 +1,4 @@
+venv
+__pycache__/
+diagram.svg
+proxmox_talos_k8s_network.svg
